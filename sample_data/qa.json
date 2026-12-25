@@ -1,0 +1,22 @@
+[
+  {"question": "How much is the Plus plan?", "source": "membership_and_billing", "section": "Membership plans", "answerable": true},
+  {"question": "Do students have to pay the joining fee?", "source": "membership_and_billing", "section": "Joining fee", "answerable": true},
+  {"question": "What happens if my payment fails?", "source": "membership_and_billing", "section": "Billing date and payment", "answerable": true},
+  {"question": "Can I freeze my membership if I'm travelling?", "source": "membership_and_billing", "section": "Freezing your membership", "answerable": true},
+  {"question": "How much notice do I need to give to cancel a monthly plan?", "source": "membership_and_billing", "section": "Cancelling", "answerable": true},
+  {"question": "Can I get a refund on my annual plan after a month?", "source": "membership_and_billing", "section": "Cancelling", "answerable": true},
+  {"question": "How long do refunds take?", "source": "membership_and_billing", "section": "Refunds", "answerable": true},
+  {"question": "What time is yoga?", "source": "classes_and_booking", "section": "Class timetable", "answerable": true},
+  {"question": "Are there classes on Sunday?", "source": "classes_and_booking", "section": "Class timetable", "answerable": true},
+  {"question": "Can Basic members join group classes?", "source": "classes_and_booking", "section": "Who can book", "answerable": true},
+  {"question": "How many people fit in a spin class?", "source": "classes_and_booking", "section": "How to book", "answerable": true},
+  {"question": "What happens if I miss classes without cancelling?", "source": "classes_and_booking", "section": "Cancelling a class booking", "answerable": true},
+  {"question": "How much does personal training cost?", "source": "classes_and_booking", "section": "Personal training", "answerable": true},
+  {"question": "What are the opening hours on Sunday?", "source": "facilities_and_safety", "section": "Opening hours", "answerable": true},
+  {"question": "Do I need my own lock?", "source": "facilities_and_safety", "section": "Lockers and towels", "answerable": true},
+  {"question": "Is parking free?", "source": "facilities_and_safety", "section": "Parking", "answerable": true},
+  {"question": "Is there a defibrillator at the gym?", "source": "facilities_and_safety", "section": "Health and safety", "answerable": true},
+  {"question": "Can my 15 year old son use the gym?", "source": "facilities_and_safety", "section": "Guests and children", "answerable": true},
+  {"question": "Do you have a swimming pool?", "source": "", "section": "", "answerable": false},
+  {"question": "Which protein powder brand do you sell?", "source": "", "section": "", "answerable": false}
+]
