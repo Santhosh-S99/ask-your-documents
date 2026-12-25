@@ -69,7 +69,7 @@ def main():
         d.text((sx, y), big, font=f(BOLD, 64), fill=ACCENT)
         d.multiline_text((sx + int(d.textlength(big, font=f(BOLD, 64))) + 24, y + 6), small, font=f(REG, 26), fill=(209, 213, 219), spacing=6)
         sx += 720
-    d.text((140, 1120), "Demo project  |  Santhosh Kumar S, AI/ML Engineer", font=f(BOLD, 30), fill=ACCENT)
+    d.text((140, 1120), "Santhosh Kumar S  |  AI/ML Engineer", font=f(BOLD, 30), fill=ACCENT)
     img.save(ROOT / "docs" / "cover.png")
     print("saved docs/cover.png")
 
