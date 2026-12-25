@@ -1,6 +1,6 @@
 # Harbor Fitness Club: Group Classes and Booking Rules
 
-Harbor Fitness Club is a fictional gym used for a software demo.
+Harbor Fitness Club is a fictional gym used as sample data.
 
 ## Class timetable
 

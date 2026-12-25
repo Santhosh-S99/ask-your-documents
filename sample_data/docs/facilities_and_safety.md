@@ -1,6 +1,6 @@
 # Harbor Fitness Club: Facilities and Safety FAQ
 
-Harbor Fitness Club is a fictional gym used for a software demo.
+Harbor Fitness Club is a fictional gym used as sample data.
 
 ## Opening hours
 

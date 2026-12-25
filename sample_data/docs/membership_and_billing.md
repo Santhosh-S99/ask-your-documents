@@ -1,6 +1,6 @@
 # Harbor Fitness Club: Membership and Billing Policy
 
-Harbor Fitness Club is a fictional gym used for a software demo. Last updated 1 November 2026.
+Harbor Fitness Club is a fictional gym used as sample data. Last updated 1 November 2026.
 
 ## Membership plans
 
